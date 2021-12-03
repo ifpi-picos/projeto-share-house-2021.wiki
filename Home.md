@@ -1,8 +1,8 @@
 # Share House
 
-### Sistema Web para Divisão de Aluguel
+### Sistema Web para Divisão de Aluguel.
 
-### Funcionalidades:
+Funcionalidades:
 - Cadastro de Usuários (Clientes e Administradores);
 - Cadastro simples de imóveis;
 - Cadastro completo de imóveis (fotos, geolocalização);
